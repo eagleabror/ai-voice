@@ -14,7 +14,7 @@ const [status, setStatus] = useState('');
     setBusy(true);
     setStatus('');
     try {
-      const res = await fetch('https://ai-voice.eagleabror.workers.dev/register', {
+      const res = await fetch('/register', {
         method: 'POST',
         body: new URLSearchParams({
           name: String(new FormData(form).get('name') ?? ''),
